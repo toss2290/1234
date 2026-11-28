@@ -1,0 +1,45 @@
+schema_version = "1.0.0"
+id = "image_reconstruction"
+version = "0.10.290"
+name = "Image Construction"
+tagline = "Solve cameras and reference points from matched images"
+maintainer = "Image Reconstruction Project"
+type = "add-on"
+tags = ["Camera", "Modeling"]
+blender_version_min = "4.2.0"
+platforms = ["windows-x64"]
+license = ["SPDX:GPL-3.0-or-later"]
+wheels = [
+  "./wheels/segno-1.6.6-py3-none-any.whl",
+  "./wheels/scipy-1.18.1-cp313-cp313-win_amd64.whl",
+  "./wheels/opencv_python_headless-5.0.0.93-cp37-abi3-win_amd64.whl",
+  "./wheels/pillow-12.3.0-cp313-cp313-win_amd64.whl",
+]
+
+[permissions]
+network = "Receive selected phone images during temporary import sessions"
+files = "Import selected images and export project reports"
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
